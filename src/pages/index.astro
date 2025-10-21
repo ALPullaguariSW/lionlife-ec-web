@@ -1,0 +1,21 @@
+---
+// src/pages/index.astro
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import WhyChooseUs from '../components/WhyChooseUs.astro';
+import FeaturedProducts from '../components/FeaturedProducts.astro';
+import PersonalBrand from '../components/PersonalBrand.astro';
+import InstagramFeed from '../components/InstagramFeed.astro';
+// Podríamos añadir un componente para la Oportunidad de Negocio aquí también
+---
+
+<Layout title="LionLifeEc | Potencia tu Bienestar y Emprendimiento">
+  <main>
+    <Hero />
+    <WhyChooseUs />
+    <FeaturedProducts />
+    <PersonalBrand />
+    <InstagramFeed />
+    <!-- Aquí iría el componente de Oportunidad de Negocio -->
+  </main>
+</Layout>
